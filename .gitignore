@@ -27,6 +27,8 @@ ENV/
 !requirements.txt
 !README*.md
 !COMPLETE_SYSTEM_README.md
+# Allow PDFs in GenAi_resume folder
+!GenAi_resume/*.pdf
 
 # PAN Analysis Project (separate project)
 pan_analysis_project/
