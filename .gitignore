@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+
+# Data files
+*.json
+*.pdf
+*.txt
+!requirements.txt
+!README*.md
+!COMPLETE_SYSTEM_README.md
+
+# PAN Analysis Project (separate project)
+pan_analysis_project/
+
+# OS
+.DS_Store
+Thumbs.db
